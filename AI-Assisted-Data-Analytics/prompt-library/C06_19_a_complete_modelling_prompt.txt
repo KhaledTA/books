@@ -1,0 +1,11 @@
+# A complete modelling prompt
+# Appendix C.6 — Predictive Models and Segments
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior data scientist who writes clear, reproducible scikit-learn code for analysts.
+
+[Context] Google Colab. DataFrame `df` (20,640 California census districts, 1990). Target: `median_house_value` (USD, capped at 500,001). Numeric features: `longitude`, `latitude`, `housing_median_age`, `total_rooms`, `total_bedrooms` (207 missing), `population`, `households`, `median_income` (tens of thousands of USD). Categorical: `ocean_proximity` (5 categories).
+
+[Task] (1) Fill missing `total_bedrooms` with the median and one-hot encode `ocean_proximity` (drop one category). (2) Split 80/20 with `random_state=42`. (3) Print the test RMSE of a baseline that predicts the training mean. (4) Fit a linear regression and print train R², test R², test RMSE and test MAE. (5) Print the coefficients sorted by value.
+
+[Format] One code block with comments. After the code, explain how to interpret each metric, and list three checks I should perform before trusting the model.

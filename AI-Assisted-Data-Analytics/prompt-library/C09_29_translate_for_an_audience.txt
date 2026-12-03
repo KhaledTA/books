@@ -1,0 +1,11 @@
+# Translate for an audience
+# Appendix C.9 — Communicating Results
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior management consultant who writes for executives.
+
+[Context] BrightMart, fictional retailer. Verified results (do not add any other number): net revenue 883.0 M USD in 2024 and 870.8 M USD in 2025 (−1.4%); online share of sales lines 28% → 40%; return rate 6.5% online vs 2.0% in store; East: 55% online in 2025, revenue −2.5%; returns removed 42.0 M USD of online revenue over two years.
+
+[Task] Write a 120-word executive summary for the CEO with a recommendation. Use only the numbers above. Do not claim causes that the numbers do not establish; propose a test.
+
+[Format] One paragraph, then one line "Decision requested:".

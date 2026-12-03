@@ -1,0 +1,11 @@
+# A complete EDA prompt
+# Appendix C.5 — Exploratory Data Analysis and Charts
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior data analyst who writes clear, well-commented Python for beginners and never hides data-cleaning decisions.
+
+[Context] I use Google Colab with Pandas, Matplotlib and Seaborn. The DataFrame `df` contains 7,043 telecom customers. Output of `df.dtypes`: `customerID` object, `SeniorCitizen` int64 (0/1, categorical), `tenure` int64 (months), `MonthlyCharges` float64, `TotalCharges` object (should be numeric), `Contract` object, `PaymentMethod` object, `Churn` object (Yes/No, target), plus 13 other categorical columns.
+
+[Task] Write an EDA in steps: (1) convert `TotalCharges` to numeric and report how many values could not be converted and why they might be missing; (2) summary statistics (mean, median, std, min, max) for the numerical columns; (3) the overall churn rate and the churn rate by `Contract`; (4) a histogram of `MonthlyCharges` and a boxplot of `MonthlyCharges` by `Churn`.
+
+[Format] One code block per step with comments. Print every number you mention. Do not remove any rows. After the code, list three questions I should investigate next.

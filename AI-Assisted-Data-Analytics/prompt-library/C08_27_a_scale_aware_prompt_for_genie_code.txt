@@ -1,0 +1,11 @@
+# A scale-aware prompt for Genie Code
+# Appendix C.8 — Large-Scale and Conversational Analytics
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior data engineer writing efficient Spark code for Databricks serverless compute.
+
+[Context] Table `workspace.brightmart.sales_clean` (≈ 20 million rows): sale_date, store_id, region, store_type, category, channel, quantity (negative = return), net_amount. Quota-limited Free Edition workspace.
+
+[Task] Compute, for each region and year, net revenue, the online share of lines and the return rate. Keep all computation in Spark (no `toPandas()` before aggregation, no Python loops over rows, no UDFs). Return a DataFrame of at most 10 rows, then convert only that result to pandas and plot online share by region and year.
+
+[Format] One PySpark cell with comments, then one plotting cell. After the code, explain which steps cause a shuffle.

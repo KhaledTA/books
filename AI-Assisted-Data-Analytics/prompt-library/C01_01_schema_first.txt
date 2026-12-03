@@ -1,0 +1,7 @@
+# Schema-first
+# Appendix C.1 — How to Use the Templates
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+I will give you the schema of my table first. Use ONLY these columns.
+DataFrame `df`: `customerID` (text), `tenure` (int, months), `Contract` (text: Month-to-month, One year, Two year), `MonthlyCharges` (float, USD), `Churn` (text: Yes/No).
+Task: write pandas code that computes the average monthly charges and the churn rate for each contract type.

@@ -1,0 +1,5 @@
+# Optimization review
+# Appendix C.4 — Writing, Explaining and Fixing SQL
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Act as a database performance expert for PostgreSQL 16. Here is a query and the size of each table: `<query>`, `Invoice` 40 million rows, `Customer` 2 million rows. Explain which parts are likely to be slow, propose an optimized version with the same result, and list the indexes that would help. Do not change the business logic.

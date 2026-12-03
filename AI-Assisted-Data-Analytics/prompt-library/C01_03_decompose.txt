@@ -1,0 +1,5 @@
+# Decompose
+# Appendix C.1 — How to Use the Templates
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Before writing any code, list the steps you would follow to detect duplicate customers in a table with `first_name`, `last_name`, `email` and `postal_code`. Wait for my approval before writing the code.

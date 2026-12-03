@@ -1,0 +1,11 @@
+# Genie Agent instructions for BrightMart
+# Appendix C.8 — Large-Scale and Conversational Analytics
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+- "Net revenue" means `SUM(net_amount)` from `sales_clean`: discounts applied, returns deducted. Always use `sales_clean`, never the raw `sales` table.
+- "Sales lines" are rows; "units" are `SUM(quantity)`. If a question says "sales" without saying which, ask whether the user means net revenue, lines or units.
+- Data covers 1 January 2024 to 31 December 2025. If a question uses relative dates ("last quarter", "this year"), state the dates you used; if they fall outside the data, say so.
+- `store_targets` has one row per store and year: always join on `store_id` and `year`.
+- Online share = share of sales lines with `channel = 'Online'`.
+- Report money in millions of USD with two decimals.
+- Do not explain causes that are not in the data; suggest what data would be needed.

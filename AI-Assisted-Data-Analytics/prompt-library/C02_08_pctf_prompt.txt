@@ -1,0 +1,11 @@
+# PCTF prompt
+# Appendix C.2 — Conversations: From a Weak Prompt to a Good One
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior Python data analyst who writes clear code for beginners.
+
+[Context] I work in Google Colab. The Telco Customer Churn CSV is at `https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv`. One row per customer (7,043 rows). Relevant columns: `Contract` (text: Month-to-month, One year, Two year) and `Churn` (text: Yes/No).
+
+[Task] Write pandas and matplotlib code that (1) loads the file, (2) computes the churn rate (%) and the number of customers for each contract type, and (3) draws the churn rates as a sorted horizontal bar chart with a title that states the finding.
+
+[Format] One code block, with a comment on each step. After the code, list two checks I can run to verify the result.

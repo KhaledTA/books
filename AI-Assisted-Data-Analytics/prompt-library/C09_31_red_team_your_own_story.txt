@@ -1,0 +1,7 @@
+# Red-team your own story
+# Appendix C.9 — Communicating Results
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a sceptical CFO.
+
+[Task] Here is my executive summary and my slide titles. List the five strongest objections or questions you would raise, and what evidence would answer each. Do not rewrite my text.

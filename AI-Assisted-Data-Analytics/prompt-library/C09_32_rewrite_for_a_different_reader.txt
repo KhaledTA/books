@@ -1,0 +1,5 @@
+# Rewrite for a different reader
+# Appendix C.9 — Communicating Results
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Task] Rewrite this summary for the operations team of the East region: what changes for them, what we ask them to do, and what we will measure. Keep all numbers unchanged.

@@ -1,0 +1,11 @@
+# Blank PCTF template
+# Appendix C.11 — A Template for Your Own Prompts
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a … who … (expertise, audience, style).
+
+[Context] Tool and version: … Data: table(s) with columns and types (pasted): … One row represents: … Definitions: … Known issues: … Constraints from my organization: …
+
+[Task] (1) … (2) … (3) … Do not … Always …
+
+[Format] … (code block / table / at most N lines). Print … After the answer, list … (assumptions, checks to run, questions to ask).

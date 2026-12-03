@@ -1,0 +1,5 @@
+# Refining a chart
+# Appendix C.5 — Exploratory Data Analysis and Charts
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+The scatter plot of tenure vs total charges is a solid blob. Update the code to: use transparency 0.3 and smaller points, color churned customers in red (#B5121B) and others in blue (#2F6CA3), add a legend, format the y-axis in dollars, and give the chart a title that states the main finding.

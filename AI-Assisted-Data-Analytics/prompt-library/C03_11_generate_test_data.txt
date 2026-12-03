@@ -1,0 +1,5 @@
+# Generate test data
+# Appendix C.3 — Data Modelling and Test Data
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Using the corrected schema, write `INSERT` statements for 10 realistic but fictional customers and 15 surveys. Include two rows that should be refused by the constraints, and mark them with a comment.

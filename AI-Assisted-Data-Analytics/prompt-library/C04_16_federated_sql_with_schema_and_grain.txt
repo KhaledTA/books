@@ -1,0 +1,15 @@
+# Federated SQL with schema and grain
+# Appendix C.4 — Writing, Explaining and Fixing SQL
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior analytics engineer who writes Trino SQL.
+
+[Context] Trino (latest version). Catalogs and tables:
+`chinook.public.customer(customer_id INTEGER PK, first_name, last_name, country, support_rep_id INTEGER FK -> employee)` — one row per customer;
+`chinook.public.invoice(invoice_id INTEGER PK, customer_id INTEGER, invoice_date TIMESTAMP(3), total DECIMAL(10,2))` — one row per invoice;
+`support.support.tickets(ticket_id INTEGER PK, customer_id INTEGER, opened_at TIMESTAMP, channel VARCHAR, language VARCHAR, body VARCHAR, resolution_hours DECIMAL(6,1))` — one row per ticket.
+`chinook` is PostgreSQL and `support` is MySQL: joins between them run in Trino. Aggregate each source to `customer_id` before joining across catalogs.
+
+[Task] For each support channel, return the number of tickets, the number of distinct customers, the average resolution time in hours, and the average 2013 revenue of the customers who used that channel.
+
+[Format] One Trino query with CTEs, commented. Then list your assumptions and one reconciliation check.

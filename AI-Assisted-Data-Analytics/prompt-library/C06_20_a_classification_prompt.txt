@@ -1,0 +1,11 @@
+# A classification prompt
+# Appendix C.6 — Predictive Models and Segments
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior data scientist who writes clear, reproducible scikit-learn code for business analysts.
+
+[Context] Google Colab. `telco.csv` has 7,043 customers and 21 columns. Target: `Churn` (Yes = positive class, 26.5%). `TotalCharges` is stored as text and has 11 blanks for customers with tenure 0. `customerID` is an identifier.
+
+[Task] (1) Convert `TotalCharges` to numeric and set the blanks to 0. (2) One-hot encode the categorical columns (drop one category each). (3) Split 80/20, stratified, `random_state=42`. (4) Print the accuracy of a baseline that always predicts "No". (5) Fit a logistic regression with scaled features. (6) Print the confusion matrix, the classification report and the ROC AUC on the test set.
+
+[Format] One commented code block. After the code, explain which numbers matter for a retention campaign and list three checks before trusting the model.

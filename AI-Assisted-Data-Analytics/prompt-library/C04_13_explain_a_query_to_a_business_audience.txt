@@ -1,0 +1,5 @@
+# Explain a query to a business audience
+# Appendix C.4 — Writing, Explaining and Fixing SQL
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Explain the following SQLite query in two parts: (1) line by line for a junior analyst, (2) in three sentences for a sales manager with no SQL knowledge, describing which business question it answers. Point out any risk of incorrect results. `<paste query>`

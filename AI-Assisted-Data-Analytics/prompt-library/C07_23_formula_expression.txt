@@ -1,0 +1,5 @@
+# Formula expression
+# Appendix C.7 — Visual Workflows (Alteryx)
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+I am in an Alteryx Formula tool. Fields: `[HireDate]` (Date), `[Review_Score]` (Double, may be null), `[Department]` (V_String, may contain extra spaces and inconsistent case). Write one expression that returns "Eligible" when the department is Sales (whatever the case or spaces), the score is 4 or more, and the employee was hired at least one year before 2026-06-30; otherwise "Not eligible". Treat a null score as not eligible. Explain each function you use.

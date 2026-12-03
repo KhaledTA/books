@@ -1,0 +1,5 @@
+# Critique
+# Appendix C.1 — How to Use the Templates
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Review the code above as a strict senior reviewer. List any logical errors, edge cases (nulls, zero values, duplicates, date boundaries) and performance issues. Do not rewrite the code yet; list the problems by severity.

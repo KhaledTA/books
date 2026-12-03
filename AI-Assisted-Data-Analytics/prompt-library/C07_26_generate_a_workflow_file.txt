@@ -1,0 +1,11 @@
+# Generate a workflow file
+# Appendix C.7 — Visual Workflows (Alteryx)
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as an Alteryx Designer expert.
+
+[Context] Alteryx Designer 2026.1. Files in `C:\data\chapter08\`: `chinook_invoices.csv` (InvoiceId, CustomerId, InvoiceDate yyyy-MM-dd, BillingCountry, Total; all fields read as text).
+
+[Task] Generate a complete `.yxmd` workflow file that: (1) reads the file; (2) converts `Total` to Double and `InvoiceDate` to Date with a Select tool; (3) keeps the invoices of 2013 with a Filter; (4) computes the revenue and the number of invoices per `BillingCountry` with a Summarize tool; (5) sorts by revenue, descending; (6) ends with a Browse tool. Connect a Browse to the F anchor of the Filter. Do not add any Output Data tool.
+
+[Format] The complete XML in one code block, then a table listing each ToolID, the tool and its configuration, so that I can check it.

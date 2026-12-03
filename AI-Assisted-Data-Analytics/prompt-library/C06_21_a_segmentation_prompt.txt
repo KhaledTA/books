@@ -1,0 +1,11 @@
+# A segmentation prompt
+# Appendix C.6 — Predictive Models and Segments
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior data scientist specializing in customer segmentation.
+
+[Context] Google Colab. Telco customer data (7,043 rows). I want behavioural segments, not churn prediction. Candidate features: `tenure` (months), `MonthlyCharges` (USD), `AddOns` (0–6, count of add-on services), `ContractMonths` (1, 12 or 24).
+
+[Task] (1) Standardize the four features. (2) For k = 2 to 8, run k-means (`n_init=10`, `random_state=42`) and plot inertia and silhouette. (3) Fit k = 4 and print the mean of each feature per segment, the number of customers, and — as external variables not used in the clustering — the churn rate and the share of total monthly charges.
+
+[Format] One commented code block, then a table of segment profiles. Do not name the segments yet.

@@ -1,0 +1,5 @@
+# Error feedback
+# Appendix C.1 — How to Use the Templates
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Your code raised this error in Google Colab: `KeyError: 'churn'`. Here are the actual column names from `df.columns`: `[...]`. Correct the code and explain the cause.

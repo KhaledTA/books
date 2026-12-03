@@ -1,0 +1,5 @@
+# Refinement
+# Appendix C.2 — Conversations: From a Weak Prompt to a Good One
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Good. Now add the average `MonthlyCharges` per contract type to the summary table, and draw a second chart showing churn by `InternetService`, using the same style.

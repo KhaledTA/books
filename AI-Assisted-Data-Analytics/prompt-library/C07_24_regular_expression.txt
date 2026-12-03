@@ -1,0 +1,5 @@
+# Regular expression
+# Appendix C.7 — Visual Workflows (Alteryx)
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+In an Alteryx Formula tool, the field `[Address]` contains Canadian addresses ending with a postal code such as "H3A 0G4". Write a REGEX_Replace expression that returns only the postal code, and a REGEX_Match expression that checks whether a value is a valid Canadian postal code format. Then give me five test values (valid and invalid) and the expected result for each.

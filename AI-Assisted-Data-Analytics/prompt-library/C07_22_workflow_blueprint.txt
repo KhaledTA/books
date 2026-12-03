@@ -1,0 +1,11 @@
+# Workflow blueprint
+# Appendix C.7 — Visual Workflows (Alteryx)
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as an Alteryx Designer expert who teaches beginners.
+
+[Context] I have three files: `chinook_invoices.csv` (InvoiceId, CustomerId, InvoiceDate yyyy-MM-dd, BillingCountry, Total), `chinook_customers.csv` (CustomerId, FirstName, LastName, City, Country, SupportRepId) and `country_regions.xlsx` (Country, Region). CSV fields are read as text.
+
+[Task] Design a workflow that computes 2013 revenue, number of invoices and number of distinct customers per region. List the tools in order, with the configuration of each one, including data type conversions.
+
+[Format] A numbered list of tools. For every Join, say what I should check in the L and R outputs. End with two checks to validate the result.

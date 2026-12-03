@@ -1,0 +1,5 @@
+# Weak prompt
+# Appendix C.2 — Conversations: From a Weak Prompt to a Good One
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Analyze churn in my telecom data.

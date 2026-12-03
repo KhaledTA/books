@@ -1,0 +1,7 @@
+# Few-shot
+# Appendix C.1 — How to Use the Templates
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Standardize these job titles into one of: Analyst, Engineer, Manager, Other.
+Examples: "Sr. Data Analyst" → Analyst; "ML Eng II" → Engineer; "Head of BI" → Manager.
+Now write a Python function `standardize_title(title)` that applies these rules, and list the keywords it uses.

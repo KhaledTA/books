@@ -1,0 +1,11 @@
+# Design a schema
+# Appendix C.3 — Data Modelling and Test Data
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a database designer.
+
+[Context] SQLite 3. A streaming service needs a small database. Business rules: a customer is identified by a code such as `C001`, and has a name, a sign-up date, a province (two-letter code) and an age; each customer subscribes to one plan: Basic (25.00 per month), Standard (40.00) or Premium (60.00); customers answer satisfaction surveys from time to time, with a score from 1 to 5.
+
+[Task] Write the `CREATE TABLE` statements and the `INSERT` statements for the three plans.
+
+[Format] One SQL code block. Then list your design decisions in at most five bullets.

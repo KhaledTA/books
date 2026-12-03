@@ -1,0 +1,5 @@
+# Error feedback for a silent error
+# Appendix C.4 — Writing, Explaining and Fixing SQL
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+The revenue of Rock in the USA (1,526.14) is higher than the total revenue of the USA (523.06 from `SELECT SUM(Total) FROM Invoice WHERE BillingCountry = 'USA'`). I think `Invoice.Total` is repeated for every invoice line. Revenue by genre must be computed from `InvoiceLine` as `UnitPrice * Quantity`. Correct the query, group by the genre key, and add a check that reconciles the result with invoice revenue by country.

@@ -1,0 +1,5 @@
+# Explain this
+# Appendix C.1 — How to Use the Templates
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+Explain the following SQL query line by line to a business analyst who knows basic SQL. Then tell me which business question it answers, and point out any risk of incorrect results. `<paste the query>`

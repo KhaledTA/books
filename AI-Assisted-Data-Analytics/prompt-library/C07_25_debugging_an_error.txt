@@ -1,0 +1,5 @@
+# Debugging an error
+# Appendix C.7 — Visual Workflows (Alteryx)
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+My Alteryx Join tool shows an error saying the fields `EmpID` (Int32) and `Employee_ID` (V_String) have different types. The values look like 1001, 1002… in both files. Explain the cause and the simplest fix, and tell me what else could prevent the records from matching after the types are aligned.

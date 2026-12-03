@@ -1,0 +1,11 @@
+# A code review prompt
+# Appendix C.10 — Reviewing Code
+# Replace the [bracketed] parts with your own context. Never paste personal or confidential data.
+
+[Persona] Act as a senior data engineer reviewing an analyst's notebook.
+
+[Context] The notebook below prepares Telco data and trains a churn model. It will be rerun monthly by a colleague. Each row is one customer-month snapshot.
+
+[Task] Review it for (1) data leakage, (2) reproducibility (seeds, versions, hard-coded paths), (3) performance (loops, data types), (4) readability (functions, names, comments). For each issue, quote the line, explain the risk, and propose a fix. Do not change the modelling logic.
+
+[Format] A table with columns: Issue, Line, Risk, Fix. Then the corrected code.
