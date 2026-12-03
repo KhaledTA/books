@@ -1,0 +1,26 @@
+# PostgreSQL 16 + pgAdmin for optional Workshop 3.6 (Appendix A, Section A.7)
+# Start: docker compose up -d   |   pgAdmin: http://localhost:5050   |   Stop: docker compose stop
+services:
+  postgres:
+    image: postgres:16
+    container_name: aida-postgres
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: student   # local practice only
+      POSTGRES_DB: analytics
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: aida-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: student@example.com
+      PGADMIN_DEFAULT_PASSWORD: student
+    ports:
+      - "5050:80"
+    depends_on:
+      - postgres
+volumes:
+  pgdata:
