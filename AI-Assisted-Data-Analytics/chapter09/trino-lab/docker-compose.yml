@@ -1,0 +1,40 @@
+# Trino federation lab - AI-Assisted Data Analytics, Chapter 9
+# Local practice only: passwords are for this lab, never reuse them.
+services:
+  postgres:                       # Chinook music store (sales)
+    image: postgres:16
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: student
+    volumes:
+      - ./init/Chinook_PostgreSql.sql:/docker-entrypoint-initdb.d/01_chinook.sql:ro
+    ports: ["5432:5432"]
+
+  mysql:                          # fictional support tickets
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: student
+    volumes:
+      - ./init/support_init.sql:/docker-entrypoint-initdb.d/01_support.sql:ro
+    ports: ["3306:3306"]
+
+  trino:                          # federated SQL engine
+    image: trinodb/trino:latest
+    depends_on: [postgres, mysql]
+    volumes:
+      - ./catalog:/etc/trino/catalog:ro
+    ports: ["8080:8080"]
+
+  # Optional: a local LLM for Trino AI functions (qwen2.5:14b: about 9 GB to download,
+  # about 12 GB of memory for Docker; on smaller computers use a hosted provider instead).
+  # Start with:  docker compose --profile ai up -d
+  # Then pull a model once:  docker compose exec ollama ollama pull qwen2.5:14b
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ai"]
+    volumes:
+      - ollama:/root/.ollama
+    ports: ["11434:11434"]
+
+volumes:
+  ollama:

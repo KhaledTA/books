@@ -1,0 +1,201 @@
+EmpID,Name,Department,HireDate
+1001,Lucas Pelletier,Sales,2024-05-08
+1002,Thomas Martin,IT,2015-01-19
+1003,Amira Bouchard,Finance,2020-12-03
+1004,Lucas Bélanger,Marketing,2015-07-21
+1005,Ravi Pelletier,Marketing,2019-10-17
+1006,Aisha Pelletier,HR,2017-07-13
+1007,Chloé Gagnon,Operations,2024-11-02
+1008,Noah Bouchard,Sales,2012-06-22
+1009,Lucas Wilson,IT,2019-09-07
+1010,Fatima Wilson,Sales,2012-10-06
+1011,Karim Bouchard,operations,2017-02-05
+1012,Olivia Singh,Operations,2021-04-09
+1013,Marc Gauthier,IT,2015-05-03
+1014,Thomas Fortin,HR,2016-06-05
+1015,Thomas Tremblay,Finance,2021-06-14
+1016,  Chen Gauthier ,HR,2022-01-28
+1017,Emma Gauthier,Marketing,2021-01-16
+1018,Noah Lefebvre,Marketing,2013-01-17
+1019,Léa Singh,Sales ,2016-09-25
+1020,David Côté,Sales ,2022-05-10
+1021,Sofia Fortin,Finance,2024-01-29
+1022,Hugo Nguyen,Marketing,2014-12-30
+1023,Sofia Smith,IT,2017-07-11
+1024,Gabriel Haddad,Sales,2024-03-01
+1025,Nadia Fortin,Marketing,2013-09-28
+1026,Noah Morin,Marketing,2024-09-06
+1027,Chloé Singh,Sales ,2017-04-07
+1028,Chen Dubois,Finance,2021-08-23
+1029,Sofia Singh,Marketing,2018-02-26
+1030,Karim Wilson,Sales,2017-07-07
+1031,Hugo Tremblay,Sales,2017-04-04
+1032,Amira Bouchard,Operations,2012-05-11
+1033,Yasmine Wilson,HR,2024-09-26
+1034,Samuel Singh,IT,2022-08-25
+1035,Hugo Nguyen,Marketing,2024-11-30
+1036,Chloé Lavoie,Operations,2019-11-15
+1037,Ravi Gauthier,Finance,2025-06-11
+1038,Inès Martin,Marketing,2013-02-24
+1039,Thomas Lavoie,Operations,2017-01-03
+1040,Noah Fortin,Marketing,2019-12-26
+1041,Maya Pelletier,IT,2018-09-19
+1042,Amira Lefebvre,Marketing,2012-02-01
+1043,Lucas Dubois,sales,2013-06-06
+1044,Olivia Nguyen,IT,2018-04-25
+1045,Samuel Roy,Sales,2023-07-27
+1046,Emma Tremblay,Finance,2020-07-30
+1047,Sofia Nguyen,Finance,2016-01-03
+1048,Karim Gagnon,sales,2023-03-25
+1049,Yasmine Roy,IT,2024-06-08
+1050,Marc Bouchard,Finance,2016-01-24
+1051,Chloé Dubois,IT,2024-11-07
+1052,Amira Côté,Marketing,2015-03-31
+1053,Karim Roy,Marketing,2020-01-25
+1054,Amira Lefebvre,Finance,2016-08-18
+1055,Fatima Smith,Finance ,2022-01-24
+1056,  Lucas Bélanger ,IT,2012-10-29
+1057,Louis Lavoie,Finance ,2012-09-30
+1058,  Louis Lefebvre ,Marketing,2025-01-11
+1059,Ravi Dubois,Sales,2014-06-22
+1060,Noah Singh,HR,2024-04-27
+1061,Louis Dubois,Finance,2021-05-03
+1062,Lucas Haddad,Marketing,2020-06-03
+1063,Marc Fortin,finance,2022-02-27
+1064,Léa Pelletier,Sales ,2013-01-16
+1065,Olivia Smith,Operations,2012-09-15
+1066,Yasmine Bouchard,Operations,2013-03-03
+1067,  David Haddad ,Sales,2012-04-14
+1068,Fatima Tremblay,MARKETING,2025-01-14
+1069,Lucas Wilson,IT,2018-04-05
+1070,Louis Haddad,Marketing,2013-09-30
+1071,Chen Tremblay,Finance,2016-06-01
+1072,Louis Lefebvre,Marketing,2014-01-14
+1073,Chloé Dubois,hr,2024-08-26
+1074,David Bélanger,Operations,2022-12-27
+1075,Chen Fortin,Operations,2012-02-07
+1076,Samuel Singh,IT,2016-03-20
+1077,Sofia Tremblay,Sales,2021-03-08
+1078,  Maya Roy ,Operations,2017-10-04
+1079,Gabriel Morin,Sales,2015-02-16
+1080,Gabriel Fortin,Sales,2017-09-26
+1081,Noah Pelletier,sales,2017-12-17
+1082,Nadia Côté,it,2021-10-17
+1083,Léa Roy,FINANCE,2019-10-02
+1084,Thomas Martin,Sales,2018-08-10
+1085,Sofia Wilson,Sales,2020-08-05
+1086,  Sarah Wilson ,IT,2023-05-13
+1087,David Bélanger,Finance,2013-04-16
+1088,Olivia Dubois,IT,2018-12-09
+1089,Olivia Haddad,Finance,2022-08-01
+1090,Thomas Pelletier,Operations,2016-01-24
+1091,Karim Fortin,Operations,2024-02-18
+1092,Ravi Lavoie,Sales,2014-09-21
+1093,Karim Lefebvre,Operations,2012-06-26
+1094,Marc Fortin,HR,2022-07-25
+1095,Sofia Bélanger,IT,2022-09-08
+1096,David Nguyen,IT,2015-01-26
+1097,Louis Roy,Finance,2025-11-26
+1098,Marc Roy,Operations,2020-07-08
+1099,Fatima Haddad,SALES,2012-07-04
+1100,Maya Bélanger,Finance,2020-05-31
+1101,Gabriel Bélanger,HR,2016-11-18
+1102,Ravi Morin,Sales,2025-06-23
+1103,Lucas Tremblay,IT,2015-11-04
+1104,Inès Haddad,Marketing,2013-04-02
+1105,Ravi Côté,HR ,2024-04-04
+1106,Olivia Morin,Sales,2014-11-26
+1107,Louis Singh,IT,2016-08-02
+1108,Samuel Lavoie,Operations,2021-04-03
+1109,Nadia Nguyen,IT,2016-08-04
+1110,Louis Gagnon,Marketing,2016-08-17
+1111,Emma Côté,IT,2018-12-06
+1112,Lucas Khan,MARKETING,2013-10-19
+1113,Sarah Haddad,IT,2019-08-02
+1114,Ravi Wilson,Sales,2024-07-11
+1115,Hugo Wilson,Sales,2025-11-23
+1116,Fatima Côté,Sales,2022-03-26
+1117,Louis Lavoie,Sales,2020-04-22
+1118,David Haddad,Finance,2015-02-11
+1119,Samuel Gagnon,Sales,2024-03-17
+1120,Sofia Gagnon,Finance,2013-05-01
+1121,Emma Khan,IT,2021-12-09
+1122,Inès Khan,Operations,2023-10-14
+1123,Olivia Lavoie,Marketing,2018-06-30
+1124,Gabriel Bélanger,Marketing,2019-12-22
+1125,Aisha Haddad,Marketing,2023-05-09
+1126,Chen Bélanger,Sales,2025-01-02
+1127,Emma Morin,IT,2012-06-17
+1128,  Thomas Nguyen ,HR,2019-03-27
+1129,Jean Wilson,Finance,2017-09-25
+1130,  Noah Khan ,Finance,2015-03-25
+1131,Noah Morin,Operations,2024-02-05
+1132,David Wilson,IT,2013-11-13
+1133,Karim Lavoie,it,2016-09-13
+1134,Samuel Martin,Operations,2017-11-05
+1135,Chloé Bélanger,Sales,2015-03-05
+1136,Yasmine Fortin,IT,2021-07-27
+1137,Lucas Khan,IT,2020-12-13
+1138,Sarah Nguyen,HR,2012-01-22
+1139,Yasmine Dubois,Marketing,2014-03-06
+1140,Gabriel Lefebvre,IT,2017-07-13
+1141,Noah Lefebvre,IT,2024-04-24
+1142,Léa Lefebvre,Marketing,2017-08-25
+1143,Yasmine Roy,sales,2017-12-14
+1144,Sofia Smith,Marketing,2021-05-21
+1145,Marc Bélanger,Operations,2023-01-10
+1146,David Haddad,Sales,2014-09-23
+1147,David Haddad,Sales,2021-05-17
+1148,Samuel Bouchard,Marketing,2024-04-03
+1149,Maya Côté,Sales,2024-06-11
+1150,Hugo Pelletier,Sales,2016-07-19
+1151,Inès Roy,Operations,2022-10-03
+1152,David Bélanger,Marketing,2023-07-26
+1153,Sofia Gagnon,Finance,2014-02-19
+1154,Hugo Fortin,Sales,2023-07-31
+1155,Ravi Tremblay,IT,2024-12-18
+1156,Marc Martin,sales,2024-05-18
+1157,Hugo Gauthier,HR,2024-03-10
+1158,Karim Nguyen,Marketing,2015-08-15
+1159,Karim Gauthier,Sales,2018-12-21
+1160,Karim Haddad,HR,2023-10-01
+1161,Samuel Martin,Finance,2013-03-28
+1162,Marc Côté,MARKETING,2015-03-23
+1163,Karim Pelletier,Sales,2014-11-26
+1164,Yasmine Pelletier,HR,2017-08-03
+1165,Noah Lefebvre,Marketing,2013-08-09
+1166,Samuel Lavoie,Sales,2014-06-26
+1167,Maya Wilson,Operations,2025-10-14
+1168,Léa Gagnon,Sales,2018-10-09
+1169,Olivia Dubois,Sales,2023-05-30
+1170,Ravi Bouchard,Finance,2013-01-19
+1171,Lucas Lavoie,Sales,2012-09-13
+1172,Karim Gagnon,Marketing,2025-05-21
+1173,Gabriel Khan,FINANCE,2025-06-13
+1174,Noah Nguyen,Operations,2012-03-07
+1175,Marc Dubois,Operations,2015-06-01
+1176,Nadia Roy,Sales,2018-12-12
+1177,Marc Wilson,Operations,2020-12-25
+1178,Fatima Lavoie,Sales,2023-09-22
+1179,Yasmine Bouchard,HR,2012-02-19
+1180,  Lucas Martin ,Sales,2013-11-08
+1181,Jean Tremblay,IT,2012-04-23
+1182,Jean Haddad,IT,2020-05-09
+1183,  Gabriel Nguyen ,Operations,2019-07-24
+1184,Sofia Tremblay,OPERATIONS,2019-06-06
+1185,Jean Fortin,Sales,2014-10-25
+1186,Léa Morin,IT,2022-08-07
+1187,  Hugo Bouchard ,IT,2024-10-13
+1188,Marc Lefebvre,Sales,2021-10-09
+1189,Chloé Singh,IT,2025-10-09
+1190,Samuel Côté,Marketing,2023-07-17
+1191,  Maya Pelletier ,Sales,2013-03-04
+1192,Louis Lavoie,Finance,2023-02-05
+1193,Olivia Singh,Finance,2020-08-25
+1194,Nadia Lavoie,Finance,2020-02-26
+1195,Louis Smith,IT,2014-10-22
+1196,Karim Martin,Finance,2016-11-23
+1197,Sofia Gauthier,Operations,2016-12-25
+1198,Noah Khan,Sales,2013-07-02
+1199,Samuel Smith,Sales,2016-09-01
+1200,Thomas Smith,Marketing,2014-04-17

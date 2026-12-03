@@ -1,0 +1,21 @@
+customerID,gender,SeniorCitizen,tenure,Contract,InternetService,MonthlyCharges,TotalCharges,Churn
+7590-VHVEG,Female,0,1,Month-to-month,DSL,29.85,29.85,No
+5575-GNVDE,Male,0,34,One year,DSL,56.95,1889.5,No
+3668-QPYBK,Male,0,2,Month-to-month,DSL,53.85,108.15,Yes
+7795-CFOCW,Male,0,45,One year,DSL,42.3,1840.75,No
+9237-HQITU,Female,0,2,Month-to-month,Fiber optic,70.7,151.65,Yes
+9305-CDSKC,Female,0,8,Month-to-month,Fiber optic,99.65,820.5,Yes
+1452-KIOVK,Male,0,22,Month-to-month,Fiber optic,89.1,1949.4,No
+6713-OKOMC,Female,0,10,Month-to-month,DSL,29.75,301.9,No
+7892-POOKP,Female,0,28,Month-to-month,Fiber optic,104.8,3046.05,Yes
+6388-TABGU,Male,0,62,One year,DSL,56.15,3487.95,No
+9763-GRSKD,Male,0,13,Month-to-month,DSL,49.95,587.45,No
+7469-LKBCI,Male,0,16,Two year,No,18.95,326.8,No
+8091-TTVAX,Male,0,58,One year,Fiber optic,100.35,5681.1,No
+0280-XJGEX,Male,0,49,Month-to-month,Fiber optic,103.7,5036.3,Yes
+5129-JLPIS,Male,0,25,Month-to-month,Fiber optic,105.5,2686.05,No
+3655-SNQYZ,Female,0,69,Two year,Fiber optic,113.25,7895.15,No
+8191-XWSZG,Female,0,52,One year,No,20.65,1022.95,No
+9959-WOFKT,Male,0,71,Two year,Fiber optic,106.7,7382.25,No
+4190-MFLUW,Female,0,10,Month-to-month,DSL,55.2,528.35,Yes
+4183-MYFRB,Female,0,21,Month-to-month,Fiber optic,90.05,1862.9,No

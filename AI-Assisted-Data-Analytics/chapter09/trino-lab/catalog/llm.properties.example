@@ -1,0 +1,13 @@
+# Rename to llm.properties to enable Trino AI functions (restart Trino afterwards).
+# Option A - local model with Ollama (no data leaves your machine):
+connector.name=ai
+ai.provider=openai
+ai.model=qwen2.5:14b
+# (tested model; about 9 GB, needs about 12 GB of memory for Docker. Smaller models such as
+#  llama3.2:3b are faster but did not follow the AI functions' instructions reliably.)
+ai.openai.endpoint=http://ollama:11434
+ai.openai.api-key=unused
+# Option B - a hosted provider (data is sent to the provider; never use confidential data):
+# ai.provider=anthropic
+# ai.model=<model name>
+# ai.anthropic.api-key=${ENV:ANTHROPIC_API_KEY}
